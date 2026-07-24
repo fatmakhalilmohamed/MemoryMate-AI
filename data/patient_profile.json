@@ -1,0 +1,15 @@
+{
+    "name": "Ahmed Hassan",
+    "age": 72,
+    "gender": "Male",
+    "doctor": "Dr. Mohamed Ali",
+    "emergency_contact": "+20 100 123 4567",
+    "blood_type": "A+",
+    "medical_conditions": [
+        "Alzheimer's Disease",
+        "Hypertension"
+    ],
+    "allergies": [
+        "Penicillin"
+    ]
+}

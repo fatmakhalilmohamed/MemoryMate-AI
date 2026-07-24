@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Secrets and local runtime
+config.env
+.env
+.cache/
+data/memorymate.db
+uploads/*
+!uploads/.gitkeep
+data/known_people/*
+!data/known_people/.gitkeep
+data/face_embeddings/*
+!data/face_embeddings/.gitkeep
+vectorstore/faiss_index/
+models/memorymate-finetuned/*
+!models/memorymate-finetuned/.gitkeep
+evaluation/results.csv
+
+# OS
+.DS_Store
+Thumbs.db

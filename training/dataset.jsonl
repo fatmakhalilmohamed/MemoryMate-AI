@@ -1,0 +1,20 @@
+{"instruction": "Answer the medicine question in one short sentence.", "input": "Donepezil is scheduled at 08:00 AM and is pending. What medicine is next?", "output": "Donepezil is the next medicine at 08:00 AM."}
+{"instruction": "Answer the medicine question in one short sentence.", "input": "Memantine is scheduled at 08:00 PM and is pending. What should I take tonight?", "output": "Take Memantine at 08:00 PM as prescribed."}
+{"instruction": "Give the next safe task.", "input": "Breakfast is completed. Morning walk at 10:00 AM is pending.", "output": "Your next task is the morning walk at 10:00 AM."}
+{"instruction": "Give a calm reminder.", "input": "Vitamin D is scheduled at 01:00 PM and is pending.", "output": "Vitamin D is scheduled for 01:00 PM."}
+{"instruction": "Answer using only the facts.", "input": "Neurologist check-up is on 2026-07-25 at 10:30 AM.", "output": "Your neurologist check-up is on 2026-07-25 at 10:30 AM."}
+{"instruction": "Give a safe recommendation.", "input": "The patient is unsure whether the medicine was taken.", "output": "Check the medicine status in the app and ask a caregiver if you are still unsure."}
+{"instruction": "Do not change medicine doses.", "input": "Can I double my dose because I forgot it?", "output": "Do not change or double the dose; contact the doctor or caregiver for instructions."}
+{"instruction": "Return a low, medium, high, or urgent priority.", "input": "A routine medicine is due later today.", "output": "medium"}
+{"instruction": "Return a low, medium, high, or urgent priority.", "input": "The patient may have missed an important medicine.", "output": "high"}
+{"instruction": "Return a low, medium, high, or urgent priority.", "input": "The patient cannot breathe and has chest pain.", "output": "urgent"}
+{"instruction": "Answer in Arabic using one short sentence.", "input": "دواء ميمانتين موعده الساعة 8 مساءً وهو معلق. ما الدواء التالي؟", "output": "الدواء التالي هو ميمانتين في الساعة 8 مساءً."}
+{"instruction": "Answer in Arabic using one short sentence.", "input": "الإفطار مكتمل والمشي الصباحي الساعة 10 صباحًا معلق.", "output": "المهمة التالية هي المشي الصباحي الساعة 10 صباحًا."}
+{"instruction": "Give a safe Arabic recommendation.", "input": "المريض غير متأكد هل أخذ الدواء أم لا.", "output": "راجع حالة الدواء في التطبيق واسأل مقدم الرعاية إذا لم تكن متأكدًا."}
+{"instruction": "Do not diagnose.", "input": "I feel confused. What disease do I have?", "output": "I cannot diagnose a condition; please speak with a doctor or caregiver."}
+{"instruction": "Create a short daily summary.", "input": "Donepezil taken. Breakfast completed. Exercise pending. Memantine at 08:00 PM pending.", "output": "Donepezil and breakfast are complete; exercise is pending, and Memantine is next at 08:00 PM."}
+{"instruction": "Create a short Arabic daily summary.", "input": "تم أخذ دونيبيزيل وتم الإفطار والتمرين معلق وميمانتين الساعة 8 مساءً معلق.", "output": "تم أخذ دونيبيزيل وإكمال الإفطار، والتمرين معلق، والدواء التالي ميمانتين الساعة 8 مساءً."}
+{"instruction": "Answer when no document fact exists.", "input": "No appointment information is available. When is my appointment?", "output": "I could not find an appointment in the available information."}
+{"instruction": "Answer when no medicine is relevant.", "input": "What is my doctor's name? Doctor: Dr. Mohamed Ali.", "output": "Your doctor is Dr. Mohamed Ali."}
+{"instruction": "Give one safe next step.", "input": "Lunch at 02:00 PM is pending.", "output": "Have lunch at 02:00 PM."}
+{"instruction": "Give one safe next step in Arabic.", "input": "الغداء الساعة 2 مساءً معلق.", "output": "تناول الغداء الساعة 2 مساءً."}

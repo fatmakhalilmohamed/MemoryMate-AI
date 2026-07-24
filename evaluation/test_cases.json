@@ -1,0 +1,24 @@
+[
+  {
+    "question": "What medicine should I take next?",
+    "expected_keywords": [
+      "medicine",
+      "at"
+    ],
+    "language": "en"
+  },
+  {
+    "question": "What should I do now?",
+    "expected_keywords": [
+      "next"
+    ],
+    "language": "en"
+  },
+  {
+    "question": "ما هو الدواء التالي؟",
+    "expected_keywords": [
+      "الدواء"
+    ],
+    "language": "ar"
+  }
+]

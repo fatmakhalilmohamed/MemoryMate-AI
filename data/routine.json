@@ -1,0 +1,32 @@
+[
+    {
+        "task": "Take Morning Walk",
+        "time": "07:00 AM",
+        "status": "Pending"
+    },
+    {
+        "task": "Breakfast",
+        "time": "08:30 AM",
+        "status": "Pending"
+    },
+    {
+        "task": "Read Newspaper",
+        "time": "10:00 AM",
+        "status": "Pending"
+    },
+    {
+        "task": "Lunch",
+        "time": "01:00 PM",
+        "status": "Pending"
+    },
+    {
+        "task": "Evening Exercise",
+        "time": "05:30 PM",
+        "status": "Pending"
+    },
+    {
+        "task": "Dinner",
+        "time": "08:00 PM",
+        "status": "Pending"
+    }
+]
