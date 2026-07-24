@@ -1,8 +1,8 @@
-# 🚀 [Tips Hindawi](https://www.tipshindawi.com/) Challenge (June–July) 2026
+# 🧠 MemoryMate AI
 
-> 🏆 This repository is my official submission for the [**Tips Hindawi**](https://www.tipshindawi.com/) **Challenge (June–July 2026)**.
+> A bilingual AI-powered educational memory-support application built with Streamlit.
 
-## 👤 Participant
+## 👤 Participant Information
 
 | Field | Value |
 |---|---|
@@ -11,177 +11,132 @@
 | **GitHub Username** | [fatmakhalilmohamed](https://github.com/fatmakhalilmohamed) |
 | **Challenge Batch** | June–July 2026 |
 | **Training Program** | Large Language Models (LLMs) Program |
-| **Organization** | [**Edrak for AI**](https://edrak4ai.com/en) |
+| **Organization** | Edrak for AI – Tips Hindawi |
 
 ---
 
-# 📖 Project Overview
+## 📖 Project Overview
 
-**MemoryMate AI** is a bilingual, AI-assisted daily memory-support application built with **Streamlit**. It helps users and caregivers organize medicines, appointments, daily routines, reminders, uploaded medical documents, and daily progress in one accessible interface.
+**MemoryMate AI** is a bilingual educational assistant designed to support daily memory care in English and Arabic.
 
-The application combines persistent **SQLite** data, **LangChain**, structured LLM outputs, **Sentence Transformers**, and **FAISS-based Retrieval-Augmented Generation (RAG)**. It can answer questions using stored patient information and uploaded PDF documents, generate daily summaries, simulate spoken responses, and demonstrate educational face similarity.
+It helps organize medicines, appointments, daily routines, reminders, uploaded PDF documents, and patient-related information. The project combines Streamlit, SQLite, LangChain, FAISS, Hugging Face models, structured AI responses, analytics, voice-response simulation, and an educational face-similarity feature.
 
-> ⚠️ **Important:** MemoryMate AI is an educational support project. It does not diagnose diseases, prescribe medication, change dosages, replace a healthcare professional, or provide emergency medical services.
-
----
-
-# ✨ Features
-
-- 🏠 **Patient dashboard** with profile details, adherence statistics, medicines, tasks, and the next appointment.
-- 💊 **Medicine management** with schedules, taken/pending status, deletion confirmation, and daily reset.
-- 📅 **Appointment management** with date, time, location, and status tracking.
-- 📋 **Daily routine tracking** with completed/pending states and undo support.
-- 💬 **Bilingual AI chat** in English and Arabic using grounded patient, routine, appointment, and document data.
-- 📄 **PDF upload and RAG indexing** using Sentence Transformers and FAISS.
-- 📊 **AI-generated daily summary** with priorities and recommendations.
-- 🔔 **Notification center** for medicines, routines, and appointments, including browser sound support.
-- 📈 **Analytics dashboard** showing compliance, pending actions, questions, and indexed documents.
-- 🎙️ **Voice chat simulation** with text-to-speech playback of AI responses.
-- 🙂 **Educational face-similarity demo** for registering and recognizing known people.
-- 🌐 **English/Arabic interface** with right-to-left layout support.
-- 🧾 **Structured JSON output** using Pydantic models for safer and more predictable AI responses.
-- 💾 **SQLite persistence** so application data remains available after restarting the app.
+> [!IMPORTANT]
+> MemoryMate AI is an educational prototype. It does not diagnose diseases, change medication or doses, replace a doctor or caregiver, or provide emergency medical services.
 
 ---
 
-# 🛠️ Technologies Used
+## ✨ Main Features
+
+- Bilingual English and Arabic interface
+- Patient dashboard with daily status and upcoming appointment
+- Medicine tracking with taken and pending states
+- Appointment management
+- Daily routine tracking
+- Smart notifications and optional reminder sound
+- AI chat grounded in stored patient information
+- Structured AI output using Pydantic
+- PDF upload, extraction, indexing, and FAISS retrieval
+- Medicine and appointment import from documents
+- AI-generated daily summary
+- SQLite-based analytics
+- Voice-response simulation
+- Educational face visual-similarity demonstration
+- Local fine-tuned Hugging Face model support
+
+---
+
+## 🛠️ Technologies Used
 
 | Category | Technologies |
 |---|---|
-| **Frontend / App Framework** | Streamlit |
-| **Programming Language** | Python |
+| **Language** | Python |
+| **Interface** | Streamlit |
 | **Database** | SQLite |
-| **LLM Orchestration** | LangChain, LCEL |
+| **LLM Framework** | LangChain |
+| **Models** | Hugging Face Transformers |
+| **Retrieval** | FAISS, Sentence Transformers |
 | **Structured Output** | Pydantic |
-| **RAG Pipeline** | Sentence Transformers, FAISS |
-| **Document Processing** | PDF text extraction and chunking |
-| **AI Model Integration** | Hugging Face models / local model support |
-| **Voice** | Text-to-speech simulation |
-| **Computer Vision** | Educational face-similarity processing |
-| **Data Visualization** | Streamlit charts and tables |
-| **Version Control** | Git and GitHub |
+| **Data and Analytics** | Pandas |
+| **Document Processing** | PDF extraction and indexing |
+| **Fine-Tuning** | LoRA fine-tuning on Kaggle |
 
 ---
 
-# 🧠 AI Concepts Implemented
-
-- **Retrieval-Augmented Generation (RAG):** retrieves relevant content from uploaded PDFs before generating an answer.
-- **Embeddings:** converts text chunks into numerical vectors using Sentence Transformers.
-- **Vector Search:** FAISS finds the most relevant stored document chunks.
-- **Prompt Engineering:** combines patient data and retrieved context into controlled prompts.
-- **Output Parsing:** Pydantic validates and parses the model response into a structured format.
-- **LangChain LCEL:** organizes model, prompt, retrieval, and parsing steps into reusable chains.
-- **Grounded Responses:** answers are based on SQLite records and uploaded documents instead of unsupported guesses.
-- **Bilingual Interaction:** supports English and Arabic questions, responses, and interface labels.
-- **LoRA Fine-Tuning Workflow:** includes a Kaggle-oriented fine-tuning workflow for adapting a language model efficiently.
-
----
-
-# 📁 Project Structure
+## 📂 Project Structure
 
 ```text
-MemoryMateAI/
+MemoryMate/
 ├── app.py
-├── database.py
-├── localization.py
+├── README.md
 ├── requirements.txt
-├── .env.example
-├── pages/
-│   ├── home.py
-│   ├── medicines.py
-│   ├── appointments.py
-│   ├── routine.py
-│   ├── chat.py
-│   ├── upload.py
-│   ├── summary.py
-│   ├── notifications.py
-│   ├── analytics.py
-│   ├── voice.py
-│   ├── faces.py
-│   └── about.py
-├── services/
-├── utils/
-├── data/
+├── ai/
 ├── assets/
 │   └── screenshots/
-└── README.md
+├── database/
+├── pages/
+├── rag/
+├── services/
+└── utils/
 ```
-
-> The exact folders may vary slightly depending on the final repository version.
 
 ---
 
-# ⚙️ Installation
+## ⚙️ Installation
 
-## 1. Clone the repository
-
-```bash
-git clone https://github.com/fatmakhalilmohamed/MemoryMateAI.git
-cd MemoryMateAI
-```
-
-## 2. Create a virtual environment
-
-### Windows
+### 1. Clone the repository
 
 ```bash
-py -m venv .venv
-.venv\Scripts\activate
+git clone https://github.com/fatmakhalilmohamed/MemoryMate-AI.git
+cd MemoryMate-AI
 ```
 
-### macOS / Linux
+### 2. Create a virtual environment
 
 ```bash
-python3 -m venv .venv
-source .venv/bin/activate
+python -m venv .venv
 ```
 
-## 3. Install the required packages
+### 3. Activate it on Windows
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+### 4. Install dependencies
 
 ```bash
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 ```
 
-## 4. Configure environment variables
+### 5. Optional local fine-tuned model
 
-Create a `.env` file in the project root and add the API keys or model settings required by your implementation.
+Create a `.env` file in the project root:
 
 ```env
-HUGGINGFACEHUB_API_TOKEN=your_token_here
+MEMORYMATE_MODEL_PATH=C:\path\to\memorymate_flan_t5_model
 ```
 
-Do not upload private API keys to GitHub. Keep `.env` inside `.gitignore`.
-
-## 5. Run the Streamlit application
+### 6. Run the app
 
 ```bash
-streamlit run app.py
-```
-
-Then open the local URL shown in the terminal, usually:
-
-```text
-http://localhost:8501
+python -m streamlit run app.py
 ```
 
 ---
 
-# 🚀 Usage
+## 🚀 Usage
 
-1. Open the **Home** page to review the patient profile and today's status.
-2. Use **Medicines** to mark a medicine as taken or undo the action.
-3. Use **Appointments** to review upcoming medical visits.
-4. Use **Daily Routine** to complete daily tasks.
-5. Ask questions through **AI Chat**, such as:
-   - `What medicine should I take next?`
-   - `What should I do now?`
-   - `When is my next appointment?`
-6. Upload a PDF in **Upload Documents** to add it to the FAISS knowledge base.
-7. Open **Daily Summary** to generate a grounded AI summary and recommendations.
-8. Review reminders in **Notifications** and enable sound when needed.
-9. Open **Analytics** to monitor adherence and pending actions.
-10. Use **Voice Chat Simulation** to listen to the generated answer.
-11. Use **Face Recognition** only as an educational visual-similarity demonstration.
+1. Open **Home** to review the patient profile and daily progress.
+2. Use **Medicines** to manage medicine status.
+3. Use **Appointments** to review or delete appointments.
+4. Use **Daily Routine** to manage daily tasks.
+5. Ask questions through **AI Chat** in English or Arabic.
+6. Upload PDFs through **Upload Documents**.
+7. Generate a grounded **Daily Summary**.
+8. Review **Notifications** and reminder sound.
+9. View adherence information through **Analytics**.
+10. Explore the educational voice and face features.
 
 ---
 
@@ -189,117 +144,206 @@ http://localhost:8501
 
 ## Home Dashboard
 
-<p align="center">
-  <img src="assets/screenshots/home-overview.png" alt="MemoryMate AI home dashboard" width="95%">
-</p>
+![MemoryMate AI home dashboard](assets/screenshots/Screenshot%202026-07-24%20172018.png)
+
+---
 
 ## Daily Support Modules
 
-| Medicines | Appointments |
-|---|---|
-| <img src="assets/screenshots/medicines.png" alt="Medicines page" width="100%"> | <img src="assets/screenshots/appointments.png" alt="Appointments page" width="100%"> |
+### Medicines and Appointments
 
-| Daily Routine | Notifications |
-|---|---|
-| <img src="assets/screenshots/daily-routine.png" alt="Daily routine page" width="100%"> | <img src="assets/screenshots/notifications.png" alt="Notifications page" width="100%"> |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Medicines**
+
+![Medicines management](assets/screenshots/Screenshot%202026-07-24%20172101.png)
+
+</td>
+<td width="50%" valign="top">
+
+**Appointments**
+
+![Appointments management](assets/screenshots/Screenshot%202026-07-24%20172119.png)
+
+</td>
+</tr>
+</table>
+
+### Daily Routine and Notifications
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Daily Routine**
+
+![Daily routine tracking](assets/screenshots/Screenshot%202026-07-24%20172326.png)
+
+</td>
+<td width="50%" valign="top">
+
+**Notifications**
+
+![Notifications](assets/screenshots/Screenshot%202026-07-24%20173020.png)
+
+</td>
+</tr>
+</table>
+
+---
 
 ## Bilingual AI Chat
 
-| English Interface | Arabic Interface |
-|---|---|
-| <img src="assets/screenshots/ai-chat-en.png" alt="AI Chat in English" width="100%"> | <img src="assets/screenshots/ai-chat-ar.png" alt="AI Chat in Arabic" width="100%"> |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**English Interface**
+
+![English AI chat](assets/screenshots/Screenshot%202026-07-24%20172603.png)
+
+</td>
+<td width="50%" valign="top">
+
+**Arabic Interface**
+
+![Arabic AI chat](assets/screenshots/Screenshot%202026-07-24%20172638.png)
+
+</td>
+</tr>
+</table>
+
+---
 
 ## Document RAG and Daily Summary
 
-| Upload and Index PDF Documents | AI Daily Summary |
-|---|---|
-| <img src="assets/screenshots/upload-documents.png" alt="Upload documents page" width="100%"> | <img src="assets/screenshots/daily-summary.png" alt="Daily summary page" width="100%"> |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## Analytics
+**PDF Upload and FAISS Indexing**
 
-<p align="center">
-  <img src="assets/screenshots/analytics.png" alt="MemoryMate AI analytics dashboard" width="95%">
-</p>
+![Upload documents](assets/screenshots/Screenshot%202026-07-24%20172800.png)
+
+</td>
+<td width="50%" valign="top">
+
+**AI Daily Summary**
+
+![Daily summary](assets/screenshots/Screenshot%202026-07-24%20173059.png)
+
+</td>
+</tr>
+</table>
+
+---
+
+## Analytics Dashboard
+
+![Analytics dashboard](assets/screenshots/Screenshot%202026-07-24%20173127.png)
+
+---
 
 ## Bilingual Voice Chat Simulation
 
-| English Interface | Arabic Interface |
-|---|---|
-| <img src="assets/screenshots/voice-chat-en.png" alt="Voice chat in English" width="100%"> | <img src="assets/screenshots/voice-chat-ar.png" alt="Voice chat in Arabic" width="100%"> |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## Educational Face Similarity
+**English Interface**
 
-| Register a Known Person | Recognize a Face |
-|---|---|
-| <img src="assets/screenshots/face-recognition-register.png" alt="Register known person" width="100%"> | <img src="assets/screenshots/face-recognition-recognize.png" alt="Recognize a face" width="100%"> |
+![English voice chat](assets/screenshots/Screenshot%202026-07-24%20173420.png)
 
-## About the Project
+</td>
+<td width="50%" valign="top">
 
-<p align="center">
-  <img src="assets/screenshots/about.png" alt="About MemoryMate AI" width="95%">
-</p>
+**Arabic Interface**
 
----
+![Arabic voice chat](assets/screenshots/Screenshot%202026-07-24%20173544.png)
 
-# 📈 Results
-
-MemoryMate AI demonstrates an end-to-end educational AI application that combines:
-
-- A complete bilingual Streamlit interface.
-- Persistent patient, medicine, routine, appointment, and notification data.
-- Grounded question answering from SQLite and uploaded PDF documents.
-- FAISS semantic retrieval with Sentence Transformer embeddings.
-- Structured and validated AI output.
-- Daily adherence summaries, priorities, and recommendations.
-- Voice playback, analytics, notifications, and visual-similarity features.
-
-The final result is a practical prototype that shows how LLMs can be integrated responsibly into a real-world support workflow while keeping important medical limitations visible to the user.
+</td>
+</tr>
+</table>
 
 ---
 
-# 🔒 Safety and Privacy Notes
+## Educational Face Recognition Demo
 
-- The project is intended for **education and demonstration only**.
-- It must not be used as a replacement for professional medical advice.
-- Users should not upload confidential medical data to a public deployment.
-- API keys and secrets must never be committed to GitHub.
-- Face similarity must not be used for security, identity verification, or medical decisions.
-- A production version would require authentication, encryption, access control, consent management, and formal security testing.
+<table>
+<tr>
+<td width="50%" valign="top">
 
----
+**Register a Known Person**
 
-# 🔮 Future Improvements
+![Register a known person](assets/screenshots/Screenshot%202026-07-24%20173640.png)
 
-- Add secure user authentication and separate caregiver/patient accounts.
-- Encrypt sensitive information stored in SQLite.
-- Add real speech-to-text input instead of text-only voice simulation.
-- Support OCR for scanned prescriptions and medical documents.
-- Add push notifications, email reminders, or mobile integration.
-- Add calendar synchronization for appointments.
-- Improve document citations by showing the exact PDF page used in each answer.
-- Add automated tests for database, RAG, and structured-output workflows.
-- Deploy the application securely using Streamlit Community Cloud or another cloud platform.
-- Evaluate the AI pipeline with retrieval and answer-quality metrics.
+</td>
+<td width="50%" valign="top">
 
----
+**Recognize a Face**
 
-# 📚 About the Challenge
+![Recognize a face](assets/screenshots/Screenshot%202026-07-24%20173717.png)
 
-This project was developed as part of the [**Tips Hindawi**](https://www.tipshindawi.com/) **Challenge (June–July 2026)**.
+</td>
+</tr>
+</table>
 
-[Tips Hindawi](https://www.tipshindawi.com/) is the internships department of [**Edrak for AI**](https://edrak4ai.com/en). The challenge encourages participants to build real-world projects, apply practical skills, and showcase their work through GitHub.
-
-For more information about the challenge, training programs, and upcoming batches, visit the official [Tips Hindawi](https://www.tipshindawi.com/) website.
+> [!WARNING]
+> This face feature is an educational visual-similarity demonstration only. It must not be used for security, identity verification, or medical decisions.
 
 ---
 
-# 👩‍💻 Author
+## 🤖 AI Concepts Demonstrated
 
-**Fatma Khalil Mohamed**  
-GitHub: [@fatmakhalilmohamed](https://github.com/fatmakhalilmohamed)
+- Prompt engineering
+- Structured output parsing
+- Pydantic validation
+- Retrieval-Augmented Generation
+- FAISS vector search
+- Sentence Transformer embeddings
+- Hugging Face model integration
+- Local fine-tuned model loading
+- LoRA fine-tuning
+- Bilingual response handling
+- SQLite-grounded factual answers
+- Deterministic safety rules
 
 ---
 
-# 📄 License
+## 📈 Results
+
+The completed application demonstrates an integrated AI workflow combining persistent patient information, bilingual interaction, document retrieval, structured generation, reminders, analytics, and daily support features in one Streamlit application.
+
+---
+
+## 🔮 Future Improvements
+
+- Secure login and multiple patient profiles
+- Real speech-to-text input
+- Caregiver accounts and remote access
+- Improved medical-document extraction
+- Cloud deployment
+- Encrypted storage for sensitive information
+- Calendar and mobile notification integration
+
+---
+
+## 📚 About the Challenge
+
+This project was developed for the **Tips Hindawi Challenge – June–July 2026** as part of the **Large Language Models Program** provided through **Edrak for AI**.
+
+---
+
+## 📄 License
 
 This project is shared for educational and portfolio purposes.
+
+---
+
+## 👩‍💻 Author
+
+**Fatma Khalil Mohamed**
+
+GitHub: [fatmakhalilmohamed](https://github.com/fatmakhalilmohamed)
