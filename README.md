@@ -19,7 +19,7 @@
 
 **MemoryMate AI** is a bilingual educational assistant designed to support daily memory care in English and Arabic.
 
-It helps organize medicines, appointments, daily routines, reminders, uploaded PDF documents, and patient-related information. The project combines Streamlit, SQLite, LangChain, FAISS, Hugging Face models, structured AI responses, analytics, voice-response simulation, and an educational face-similarity feature.
+It helps organize medicines, appointments, routines, reminders, uploaded PDF documents, and patient-related information. The project combines Streamlit, SQLite, LangChain, FAISS, Hugging Face models, structured AI responses, analytics, voice-response simulation, and an educational face-similarity feature.
 
 > [!IMPORTANT]
 > MemoryMate AI is an educational prototype. It does not diagnose diseases, change medication or doses, replace a doctor or caregiver, or provide emergency medical services.
@@ -37,7 +37,6 @@ It helps organize medicines, appointments, daily routines, reminders, uploaded P
 - AI chat grounded in stored patient information
 - Structured AI output using Pydantic
 - PDF upload, extraction, indexing, and FAISS retrieval
-- Medicine and appointment import from documents
 - AI-generated daily summary
 - SQLite-based analytics
 - Voice-response simulation
@@ -58,7 +57,6 @@ It helps organize medicines, appointments, daily routines, reminders, uploaded P
 | **Retrieval** | FAISS, Sentence Transformers |
 | **Structured Output** | Pydantic |
 | **Data and Analytics** | Pandas |
-| **Document Processing** | PDF extraction and indexing |
 | **Fine-Tuning** | LoRA fine-tuning on Kaggle |
 
 ---
@@ -84,40 +82,25 @@ MemoryMate/
 
 ## ⚙️ Installation
 
-### 1. Clone the repository
-
 ```bash
 git clone https://github.com/fatmakhalilmohamed/MemoryMate-AI.git
 cd MemoryMate-AI
-```
-
-### 2. Create a virtual environment
-
-```bash
 python -m venv .venv
 ```
 
-### 3. Activate it on Windows
+Activate the environment on Windows:
 
 ```powershell
 .venv\Scripts\Activate.ps1
 ```
 
-### 4. Install dependencies
+Install dependencies:
 
 ```bash
 python -m pip install -r requirements.txt
 ```
 
-### 5. Optional local fine-tuned model
-
-Create a `.env` file in the project root:
-
-```env
-MEMORYMATE_MODEL_PATH=C:\path\to\memorymate_flan_t5_model
-```
-
-### 6. Run the app
+Run the application:
 
 ```bash
 python -m streamlit run app.py
@@ -125,26 +108,13 @@ python -m streamlit run app.py
 
 ---
 
-## 🚀 Usage
-
-1. Open **Home** to review the patient profile and daily progress.
-2. Use **Medicines** to manage medicine status.
-3. Use **Appointments** to review or delete appointments.
-4. Use **Daily Routine** to manage daily tasks.
-5. Ask questions through **AI Chat** in English or Arabic.
-6. Upload PDFs through **Upload Documents**.
-7. Generate a grounded **Daily Summary**.
-8. Review **Notifications** and reminder sound.
-9. View adherence information through **Analytics**.
-10. Explore the educational voice and face features.
-
----
-
 # 📸 Demo
 
 ## Home Dashboard
 
-![MemoryMate AI home dashboard](assets/screenshots/Screenshot%202026-07-24%20172018.png)
+![MemoryMate AI home overview](assets/screenshots/home-overview.png.png)
+
+![MemoryMate AI home details](assets/screenshots/Screenshot%202026-07-24%20172018.png)
 
 ---
 
@@ -158,14 +128,14 @@ python -m streamlit run app.py
 
 **Medicines**
 
-![Medicines management](assets/screenshots/Screenshot%202026-07-24%20172101.png)
+<img src="assets/screenshots/medicines.png.png" alt="Medicines page" width="100%">
 
 </td>
 <td width="50%" valign="top">
 
 **Appointments**
 
-![Appointments management](assets/screenshots/Screenshot%202026-07-24%20172119.png)
+<img src="assets/screenshots/Appointments%20page.png" alt="Appointments page" width="100%">
 
 </td>
 </tr>
@@ -179,14 +149,14 @@ python -m streamlit run app.py
 
 **Daily Routine**
 
-![Daily routine tracking](assets/screenshots/Screenshot%202026-07-24%20172326.png)
+<img src="assets/screenshots/Screenshot%202026-07-24%20172119.png" alt="Daily routine page" width="100%">
 
 </td>
 <td width="50%" valign="top">
 
 **Notifications**
 
-![Notifications](assets/screenshots/Screenshot%202026-07-24%20173020.png)
+<img src="assets/screenshots/Screenshot%202026-07-24%20173020.png" alt="Notifications page" width="100%">
 
 </td>
 </tr>
@@ -202,14 +172,14 @@ python -m streamlit run app.py
 
 **English Interface**
 
-![English AI chat](assets/screenshots/Screenshot%202026-07-24%20172603.png)
+<img src="assets/screenshots/Screenshot%202026-07-24%20172326.png" alt="English AI chat" width="100%">
 
 </td>
 <td width="50%" valign="top">
 
 **Arabic Interface**
 
-![Arabic AI chat](assets/screenshots/Screenshot%202026-07-24%20172638.png)
+<img src="assets/screenshots/Screenshot%202026-07-24%20172603.png" alt="Arabic AI chat" width="100%">
 
 </td>
 </tr>
@@ -225,14 +195,14 @@ python -m streamlit run app.py
 
 **PDF Upload and FAISS Indexing**
 
-![Upload documents](assets/screenshots/Screenshot%202026-07-24%20172800.png)
+<img src="assets/screenshots/Screenshot%202026-07-24%20172638.png" alt="Upload documents page" width="100%">
 
 </td>
 <td width="50%" valign="top">
 
 **AI Daily Summary**
 
-![Daily summary](assets/screenshots/Screenshot%202026-07-24%20173059.png)
+<img src="assets/screenshots/Screenshot%202026-07-24%20172800.png" alt="Daily summary page" width="100%">
 
 </td>
 </tr>
@@ -242,7 +212,7 @@ python -m streamlit run app.py
 
 ## Analytics Dashboard
 
-![Analytics dashboard](assets/screenshots/Screenshot%202026-07-24%20173127.png)
+<img src="assets/screenshots/Screenshot%202026-07-24%20173059.png" alt="Analytics dashboard" width="100%">
 
 ---
 
@@ -254,14 +224,14 @@ python -m streamlit run app.py
 
 **English Interface**
 
-![English voice chat](assets/screenshots/Screenshot%202026-07-24%20173420.png)
+<img src="assets/screenshots/Screenshot%202026-07-24%20173342.png" alt="English voice chat simulation" width="100%">
 
 </td>
 <td width="50%" valign="top">
 
 **Arabic Interface**
 
-![Arabic voice chat](assets/screenshots/Screenshot%202026-07-24%20173544.png)
+<img src="assets/screenshots/Screenshot%202026-07-24%20173544.png" alt="Arabic voice chat simulation" width="100%">
 
 </td>
 </tr>
@@ -277,14 +247,14 @@ python -m streamlit run app.py
 
 **Register a Known Person**
 
-![Register a known person](assets/screenshots/Screenshot%202026-07-24%20173640.png)
+<img src="assets/screenshots/Screenshot%202026-07-24%20173640.png" alt="Register a known person" width="100%">
 
 </td>
 <td width="50%" valign="top">
 
 **Recognize a Face**
 
-![Recognize a face](assets/screenshots/Screenshot%202026-07-24%20173717.png)
+<img src="assets/screenshots/Screenshot%202026-07-24%20173717.png" alt="Recognize a face" width="100%">
 
 </td>
 </tr>
@@ -327,12 +297,6 @@ The completed application demonstrates an integrated AI workflow combining persi
 - Cloud deployment
 - Encrypted storage for sensitive information
 - Calendar and mobile notification integration
-
----
-
-## 📚 About the Challenge
-
-This project was developed for the **Tips Hindawi Challenge – June–July 2026** as part of the **Large Language Models Program** provided through **Edrak for AI**.
 
 ---
 
