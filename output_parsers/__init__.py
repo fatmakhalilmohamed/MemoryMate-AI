@@ -1,4 +1,4 @@
-"""Output parsers used by MemoryMate AI Lite."""
+"""Output parsers used by MemoryMate AI."""
 
 from output_parsers.field_parsers import CleanTextOutputParser, PriorityOutputParser, RecommendationListOutputParser
 from output_parsers.memorymate_response import MemoryMateResponse, ResponsePriority, create_memorymate_output_parser

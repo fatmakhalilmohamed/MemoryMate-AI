@@ -5,7 +5,7 @@ and ngrok submission steps.
 
 ## 1. Open the project
 
-Open the inner `MemoryMate-AI-Lite` folder in PyCharm and select Python 3.10.
+Open the inner `MemoryMate-AI` folder in PyCharm and select Python 3.10.
 
 ## 2. Install dependencies
 

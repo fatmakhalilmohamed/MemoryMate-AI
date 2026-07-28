@@ -1,4 +1,4 @@
-"""English/Arabic localization helpers for MemoryMate AI Lite."""
+"""English/Arabic localization helpers for MemoryMate AI."""
 
 from __future__ import annotations
 
@@ -8,7 +8,7 @@ from typing import Any
 
 TRANSLATIONS: dict[str, dict[str, str]] = {
     "en": {
-        "app_name": "MemoryMate AI Lite",
+        "app_name": "MemoryMate AI",
         "tagline": "Memory support, one step at a time",
         "home": "Home",
         "medicines": "Medicines",

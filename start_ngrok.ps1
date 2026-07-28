@@ -6,5 +6,5 @@ if (-not (Test-Path ".\ngrok.exe")) {
     exit 1
 }
 
-Write-Host "Starting ngrok for SafeGuide AI Lite on port 8501..." -ForegroundColor Green
+Write-Host "Starting ngrok for MemoryMate AI on port 8501..." -ForegroundColor Green
 & ".\ngrok.exe" http 8501

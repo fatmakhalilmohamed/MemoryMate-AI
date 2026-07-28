@@ -1,4 +1,4 @@
-"""LangChain workflows used by MemoryMate AI Lite."""
+"""LangChain workflows used by MemoryMate AI."""
 
 from chains.structured_response_chain import (
     StructuredResponseError,

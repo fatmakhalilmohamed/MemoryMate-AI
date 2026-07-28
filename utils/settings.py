@@ -72,7 +72,7 @@ def get_settings() -> Settings:
     if language not in {"en", "ar"}:
         language = "en"
     settings = Settings(
-        app_title=os.getenv("APP_TITLE", "MemoryMate AI Lite").strip() or "MemoryMate AI Lite",
+        app_title=os.getenv("APP_TITLE", "MemoryMate AI").strip() or "MemoryMate AI",
         app_port=_int("APP_PORT", 8501),
         default_language=language,
         max_upload_mb=_int("MAX_UPLOAD_MB", 10),

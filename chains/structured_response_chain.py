@@ -1,4 +1,4 @@
-"""Fast LCEL structured response workflow for MemoryMate AI Lite.
+"""Fast LCEL structured response workflow for MemoryMate AI.
 
 Common patient-memory questions are answered deterministically from SQLite
 context. Other questions use one local LLM generation instead of five

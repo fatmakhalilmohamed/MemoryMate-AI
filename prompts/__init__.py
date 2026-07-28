@@ -1,4 +1,4 @@
-"""Prompt templates used by MemoryMate AI Lite."""
+"""Prompt templates used by MemoryMate AI."""
 
 from prompts.memorymate_prompt import (
     create_medicine_prompt, create_next_task_prompt, create_priority_prompt,

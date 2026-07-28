@@ -32,7 +32,7 @@ def show_about() -> None:
         )
     else:
         st.write(
-            "MemoryMate AI Lite is a bilingual educational assistant for daily memory support. "
+            "MemoryMate AI is a bilingual educational assistant for daily memory support. "
             "It combines Streamlit, SQLite, LangChain, Hugging Face, and FAISS RAG with notifications, "
             "analytics, voice simulation, and an educational face-similarity feature."
         )

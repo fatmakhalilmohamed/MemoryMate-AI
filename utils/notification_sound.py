@@ -1,4 +1,4 @@
-"""Browser notification-sound helpers for MemoryMate AI Lite."""
+"""Browser notification-sound helpers for MemoryMate AI."""
 
 from __future__ import annotations
 

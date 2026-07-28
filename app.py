@@ -1,4 +1,4 @@
-"""MemoryMate AI Lite Streamlit entrypoint."""
+"""MemoryMate AI Streamlit entrypoint."""
 
 from __future__ import annotations
 
@@ -6,7 +6,7 @@ import streamlit as st
 
 
 st.set_page_config(
-    page_title="MemoryMate AI Lite",
+    page_title="MemoryMate AI",
     page_icon="🧠",
     layout="wide",
     initial_sidebar_state="expanded",

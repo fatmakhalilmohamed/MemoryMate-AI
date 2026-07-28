@@ -1,4 +1,4 @@
-MemoryMate AI Lite — Streamlit Final Build
+MemoryMate AI  — Streamlit Final Build
 Version: 2026.07.22-streamlit-final
 Completed: bilingual UI, SQLite, daily reset, undo, RAG chat, upload, summary,
 notifications, analytics, voice simulation, and offline face-similarity demo.
